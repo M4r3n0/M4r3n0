@@ -79,8 +79,7 @@ My work focuses on **real-world products** such as digital wallets, fraud detect
 
 ---
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=M4r3n0&show_icons=true&theme=default)
+
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=M4r3n0&layout=compact)
 
 ---
