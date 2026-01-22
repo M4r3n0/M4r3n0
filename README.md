@@ -7,7 +7,7 @@
 ---
 
 ## 🧠 About Me
-I am a Software Engineering student specializing in **FinTech**, with strong expertise in **Artificial Intelligence**, **Data Engineering**, and **scalable backend systems**.
+I am a Software Engineering student specializing in **FinTech**, with strong expertise in **Artificial Intelligence**, **Data Engineering**, and **scalable systems**.
 
 I design and build **end-to-end AI-powered systems**, from data pipelines and ML models to secure APIs and cloud deployment.  
 My work focuses on **real-world products** such as digital wallets, fraud detection engines, KYC automation, and market simulation platforms.
